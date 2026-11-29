@@ -96,3 +96,13 @@ Imagens globais em 8K melhoram a visão geral, mas não mostram ruas e prédios 
 
 ## Créditos
 Imagens: NASA Earth Observatory / Blue Marble (Reto Stöckli). Fronteiras: Natural Earth. Texturas padrão: three-globe. `texturas/nuvens.jpg` e `texturas/noite.jpg` foram derivadas de imagens globais enviadas pelo autor (origem NASA; licença e atribuição a confirmar). Código, trilha e narração: Vecorion.
+
+## Bloco A — Cidades (branch `bloco-a`)
+- 10 cenas novas (Tóquio, Nova York, Xangai, Londres, Dubai, Cidade do México, Lagos, Mumbai, Singapura, São Paulo) com voz em `audio/A01.mp3 … A10.mp3` e fotos em `fotos/`.
+- Camada de fotos: zoom/pan lento, cortes, deslize e aproximação rápida, sincronizadas com a palavra da narração (`SHOTS` em `index.html`).
+- Versão completa: 15:19. A versão curta (`?v=curta`) continua a original.
+- As cenas antigas de Nova York, São Paulo, Tóquio e Dubai ficam só na versão curta (o Bloco A cobre essas cidades com mais detalhe).
+
+## Bloco B — Natureza extrema (branch `bloco-a`)
+- 10 cenas novas (vulcões, Grand Canyon, Iguaçu, Cataratas Vitória, Atacama, Uyuni, Perito Moreno, Grande Barreira de Corais, Amazônia, aurora boreal) com voz em `audio/B01.mp3 … B10.mp3` e fotos em `fotos/`.
+- Versão completa: 21:35.
