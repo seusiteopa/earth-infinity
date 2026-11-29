@@ -102,3 +102,7 @@ Imagens: NASA Earth Observatory / Blue Marble (Reto Stöckli). Fronteiras: Natur
 - Camada de fotos: zoom/pan lento, cortes, deslize e aproximação rápida, sincronizadas com a palavra da narração (`SHOTS` em `index.html`).
 - Versão completa: 15:19. A versão curta (`?v=curta`) continua a original.
 - As cenas antigas de Nova York, São Paulo, Tóquio e Dubai ficam só na versão curta (o Bloco A cobre essas cidades com mais detalhe).
+
+## Bloco B — Natureza extrema (branch `bloco-a`)
+- 10 cenas novas (vulcões, Grand Canyon, Iguaçu, Cataratas Vitória, Atacama, Uyuni, Perito Moreno, Grande Barreira de Corais, Amazônia, aurora boreal) com voz em `audio/B01.mp3 … B10.mp3` e fotos em `fotos/`.
+- Versão completa: 21:35.
