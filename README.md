@@ -106,3 +106,6 @@ Imagens: NASA Earth Observatory / Blue Marble (Reto Stöckli). Fronteiras: Natur
 ## Bloco B — Natureza extrema (branch `bloco-a`)
 - 10 cenas novas (vulcões, Grand Canyon, Iguaçu, Cataratas Vitória, Atacama, Uyuni, Perito Moreno, Grande Barreira de Corais, Amazônia, aurora boreal) com voz em `audio/B01.mp3 … B10.mp3` e fotos em `fotos/`.
 - Versão completa: 21:35.
+
+## Bloco C — Como a humanidade movimenta o mundo (cenas 50–59)
+Portos, Suez e Panamá, Vale do Silício, bolsas, agricultura, vento e sol, petróleo e energia, cabos submarinos, data centers e aviação. Vozes `audio/C01..C10.mp3`; fotos em `fotos/` (1178xx–118xx). Filme completo: 27:47.
