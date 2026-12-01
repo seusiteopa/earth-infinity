@@ -109,3 +109,6 @@ Imagens: NASA Earth Observatory / Blue Marble (Reto Stöckli). Fronteiras: Natur
 
 ## Bloco C — Como a humanidade movimenta o mundo (cenas 50–59)
 Portos, Suez e Panamá, Vale do Silício, bolsas, agricultura, vento e sol, petróleo e energia, cabos submarinos, data centers e aviação. Vozes `audio/C01..C10.mp3`; fotos em `fotos/` (1178xx–118xx). Filme completo: 27:47.
+
+## Bloco D — Vida e animais (cenas 60–69)
+Baleias, grande migração, pinguins-imperador, aves migratórias, abelhas, Pantanal, Galápagos, elefantes, fundo do mar e biodiversidade. Vozes `audio/D01..D10.mp3`; fotos 120xx em `fotos/`. Filme completo: 33:49. Fotos ainda a encaixar: ver lista de pendências no chat (gnus no rio, andorinha-do-ártico, frutas, Pantanal alagado, Darwin, submersível, espécie salva, desmatamento).
